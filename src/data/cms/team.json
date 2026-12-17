@@ -1,0 +1,51 @@
+[
+  {
+    "id": "founder",
+    "isFounder": true,
+    "isPlaceholder": true,
+    "name": "[Founder Name — Update in CMS]",
+    "role": "Founder & Managing Partner",
+    "branch": "Kolar & Bengaluru",
+    "bio": "Founded CSR Global Alliance in Kolar with a single mission: giving contractors, fleet operators, farmers, and MSMEs honest, personal loan guidance without middleman confusion or hidden upfront charges.",
+    "quote": "A machine is not just steel and hydraulics—for a contractor in Kolar or a builder in Bengaluru, it is a family's livelihood. Our job is to stand beside you at every bank desk until the machine reaches your site.",
+    "phone": "+91 70191 69994",
+    "linkedin": "https://www.linkedin.com",
+    "image": "/images/founder-portrait.webp"
+  },
+  {
+    "id": "advisor-ce",
+    "isFounder": false,
+    "isPlaceholder": true,
+    "name": "[Senior Equipment Advisor — Update]",
+    "role": "Head – Construction Equipment Desk",
+    "branch": "Bengaluru Branch",
+    "bio": "Specializes in new and used JCB, excavator, crane, and quarry fleet structuring across multiple NBFCs and private banks.",
+    "phone": "+91 70191 69994",
+    "linkedin": "https://www.linkedin.com",
+    "image": "/images/advisor-1.webp"
+  },
+  {
+    "id": "advisor-msme",
+    "isFounder": false,
+    "isPlaceholder": true,
+    "name": "[MSME & LAP Advisor — Update]",
+    "role": "Lead – MSME, LAP & Home Loans",
+    "branch": "Bengaluru Branch",
+    "bio": "Guides Bengaluru proprietors, manufacturers, and homeowners through GST-based business loans and Loan Against Property comparisons.",
+    "phone": "+91 70191 69994",
+    "linkedin": "https://www.linkedin.com",
+    "image": "/images/advisor-2.webp"
+  },
+  {
+    "id": "advisor-kolar",
+    "isFounder": false,
+    "isPlaceholder": true,
+    "name": "[Kolar Field Lead — Update]",
+    "role": "Senior Field Advisor (Kolar & KGF)",
+    "branch": "Kolar Head Office",
+    "bio": "Provides doorstep document pickup in Kannada & English across Kolar, Mulbagal, Malur, Bangarpet, and Srinivaspur.",
+    "phone": "+91 70191 69994",
+    "linkedin": "https://www.linkedin.com",
+    "image": "/images/advisor-3.webp"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "construction-equipment",
+    "slug": "/construction-equipment-loans",
+    "category": "Vehicle & Equipment",
+    "title": "Construction Equipment Loan",
+    "shortDesc": "Finance for new JCBs, excavators, cranes, loaders & road machinery with up to 90%* funding.",
+    "fullDesc": "Our flagship facilitation service for contractors, quarry operators, and first-time machine buyers across Kolar, Bengaluru, and Karnataka. Compare multiple partner banks and NBFCs through one dedicated advisor.",
+    "image": "/images/hero-excavator.webp",
+    "alt": "Yellow hydraulic excavator at an Indian construction site",
+    "flagship": true,
+    "features": [
+      "Up to 90%* funding on machine invoice value",
+      "Flexible repayment tenure up to 60 months*",
+      "Seasonal / step-up EMI options for contractors*",
+      "Doorstep document pickup in Kolar & Bengaluru"
+    ],
+    "whoShouldApply": "Infrastructure contractors, earthmoving operators, quarry & mining firms, rental fleet owners, and first-time buyers with work orders.",
+    "indicativeRate": "10.50% – 15.50% p.a.*"
+  },
+  {
+    "id": "used-equipment",
+    "slug": "/construction-equipment-loans#loan-types",
+    "category": "Vehicle & Equipment",
+    "title": "Used Equipment Loan",
+    "shortDesc": "Fast valuation & refinance for pre-owned excavators, backhoe loaders and earthmovers.",
+    "fullDesc": "Upgrade or acquire reliable second-hand construction machinery up to 7–10 years old*, or unlock working capital via refinance on machinery you already own free of hypothecation.",
+    "image": "/images/loan-used-equipment.webp",
+    "alt": "Pre-owned yellow backhoe loader in heavy machinery yard",
+    "flagship": false,
+    "features": [
+      "Funding up to 75–80%* of assessed machine valuation",
+      "Refinance & top-up options on owned equipment*",
+      "Quick field inspection in Kolar & Bengaluru",
+      "Minimal documentation for existing fleet owners"
+    ],
+    "whoShouldApply": "Sub-contractors buying pre-owned JCBs/excavators and fleet owners seeking liquidity against existing machines.",
+    "indicativeRate": "12.50% – 17.50% p.a.*"
+  },
+  {
+    "id": "commercial-vehicle",
+    "slug": "/loans#commercial-vehicle",
+    "category": "Vehicle & Equipment",
+    "title": "Commercial Vehicle Loan",
+    "shortDesc": "Loans for tippers, dumpers, trucks, trailers and light commercial vehicles.",
+    "fullDesc": "Expand your transport or construction logistics fleet with tailored financing for new and used HCVs, tippers, transit mixers, LCVs, and goods carriers across Karnataka highways.",
+    "image": "/images/loan-commercial-vehicle.webp",
+    "alt": "Heavy commercial transport truck on highway",
+    "flagship": false,
+    "features": [
+      "New & used commercial vehicles financed*",
+      "Up to 90%* chassis + body funding for fleet owners",
+      "Tenure up to 60 months* with competitive rates",
+      "Single-window multi-lender comparison"
+    ],
+    "whoShouldApply": "Logistics operators, aggregate & sand transporters, quarry fleet owners, and first-time driver-cum-owners.",
+    "indicativeRate": "10.75% – 16.00% p.a.*"
+  },
+  {
+    "id": "tractor-farm",
+    "slug": "/loans#tractor-farm",
+    "category": "Vehicle & Equipment",
+    "title": "Tractor & Farm Loan",
+    "shortDesc": "Affordable tractor, rotavator & agricultural equipment loans for Kolar & rural Karnataka.",
+    "fullDesc": "Supporting farmers, dairy entrepreneurs, and agri-contractors across Kolar, Mulbagal, Srinivaspur, Malur, and Bangarpet with seasonal harvest-aligned repayment schedules.",
+    "image": "/images/hero-tractor.webp",
+    "alt": "Agricultural tractor working in lush green farmland",
+    "flagship": false,
+    "features": [
+      "Half-yearly or quarterly crop-cycle EMI options*",
+      "Covers tractors, trailers & farm implements",
+      "Kannada-speaking local advisor support in Kolar",
+      "Simple land & KYC documentation"
+    ],
+    "whoShouldApply": "Farmers, agricultural service providers, mango & vegetable growers in Kolar district, and rural transport operators.",
+    "indicativeRate": "11.00% – 16.50% p.a.*"
+  },
+  {
+    "id": "business-msme",
+    "slug": "/loans#business-msme",
+    "category": "Business",
+    "title": "Business / MSME Loan",
+    "shortDesc": "Collateral-free & secured growth capital for traders, manufacturers and contractors.",
+    "fullDesc": "Fuel inventory, payroll, GST expansion, or industrial machinery upgrades for MSMEs, hardware dealers, granite units, and service businesses in Bengaluru and Kolar.",
+    "image": "/images/loan-msme-business.webp",
+    "alt": "Indian small business owner at retail and wholesale enterprise",
+    "flagship": false,
+    "features": [
+      "Unsecured business loans up to ₹75 Lakhs*",
+      "Overdraft / CC limits & term loans available*",
+      "Fast eligibility based on GST & bank statements",
+      "No upfront facilitation fees"
+    ],
+    "whoShouldApply": "Proprietors, partnership firms, Pvt Ltd companies, civil contractors, and MSME manufacturers.",
+    "indicativeRate": "12.00% – 19.00% p.a.*"
+  },
+  {
+    "id": "loan-against-property",
+    "slug": "/loans#loan-against-property",
+    "category": "Property",
+    "title": "Loan Against Property",
+    "shortDesc": "High-value, lower-interest funds against residential, commercial or industrial property.",
+    "fullDesc": "Unlock up to 60–70%* of your Bengaluru or Kolar property's market value for business expansion, debt consolidation, or major project mobilisation with long tenures.",
+    "image": "/images/loan-property.webp",
+    "alt": "Modern independent residential property in Bengaluru",
+    "flagship": false,
+    "features": [
+      "Lower interest rates compared to unsecured loans*",
+      "Long repayment tenures up to 15 years*",
+      "Residential, commercial & industrial properties eligible*",
+      "Balance transfer + top-up facility available"
+    ],
+    "whoShouldApply": "Property owners in Bengaluru & Kolar needing ₹10 Lakhs to ₹5 Crore+ for business or personal milestones.",
+    "indicativeRate": "9.50% – 13.50% p.a.*"
+  },
+  {
+    "id": "home-loan",
+    "slug": "/loans#home-loan",
+    "category": "Property",
+    "title": "Home Loan",
+    "shortDesc": "Build, buy or renovate your family home in Bengaluru & Kolar with top bank tie-ups.",
+    "fullDesc": "End-to-end facilitation for ready-to-move flats, independent house construction on owned plots, home extensions, and high-rate home loan balance transfers.",
+    "image": "/images/loan-home.webp",
+    "alt": "Modern Indian family residence exterior",
+    "flagship": false,
+    "features": [
+      "Up to 80–90%* of property cost financed*",
+      "Tenures up to 30 years* for salaried & self-employed",
+      "Support for BBMP, BMRDA, CMC & Panchayat khata guidance*",
+      "Zero upfront agency fee"
+    ],
+    "whoShouldApply": "Salaried professionals, self-employed business owners, and families purchasing or constructing homes.",
+    "indicativeRate": "8.60% – 11.25% p.a.*"
+  },
+  {
+    "id": "personal-loan",
+    "slug": "/loans#personal-loan",
+    "category": "Personal",
+    "title": "Personal Loan",
+    "shortDesc": "Quick, collateral-free personal finance for salaried professionals & individuals.",
+    "fullDesc": "Handle weddings, medical needs, education, or immediate family obligations smoothly with fast digital bank/NBFC processing and transparent terms.",
+    "image": "/images/loan-personal.webp",
+    "alt": "Young Indian professional working in modern office",
+    "flagship": false,
+    "features": [
+      "100% collateral-free approval*",
+      "Amounts from ₹1 Lakh to ₹40 Lakhs*",
+      "Flexible 12 to 60 month tenure*",
+      "Fast bank-to-bank disbursal support"
+    ],
+    "whoShouldApply": "Salaried employees in Bengaluru & Kolar with regular bank-credited income and stable employment.",
+    "indicativeRate": "10.99% – 18.00% p.a.*"
+  }
+]

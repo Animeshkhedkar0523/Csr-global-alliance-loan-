@@ -1,0 +1,52 @@
+{
+  "rewardTiers": [
+    {
+      "loanType": "Construction Equipment Loan (New / Used)",
+      "indicativeReward": "[Fill exact slab, e.g., ₹5,000 – ₹15,000+]*",
+      "payoutTrigger": "Post full bank/NBFC disbursal & dealer invoice confirmation",
+      "eligibility": "Dealers, mechanics, operators, contractors & existing clients"
+    },
+    {
+      "loanType": "Commercial Vehicle / Tipper Fleet Loan",
+      "indicativeReward": "[Fill exact slab per vehicle]*",
+      "payoutTrigger": "Post RC hypothecation & disbursal completion",
+      "eligibility": "Body builders, transport brokers & fleet contacts"
+    },
+    {
+      "loanType": "Loan Against Property (LAP) / Home Loan",
+      "indicativeReward": "[Fill % or flat slab by ticket size]*",
+      "payoutTrigger": "Post mortgage registration & first tranche disbursal",
+      "eligibility": "Chartered accountants, real estate advisors & clients"
+    },
+    {
+      "loanType": "Business / MSME Loan",
+      "indicativeReward": "[Fill slab by sanctioned amount]*",
+      "payoutTrigger": "Post net disbursal to borrower account",
+      "eligibility": "Tax consultants, GST practitioners & trade associations"
+    },
+    {
+      "loanType": "Tractor & Farm Equipment Loan",
+      "indicativeReward": "[Fill flat reward per tractor]*",
+      "payoutTrigger": "Post tractor delivery & lender disbursal",
+      "eligibility": "Agri dealers, village coordinators & farmers"
+    }
+  ],
+  "terms": [
+    {
+      "q": "When is a referral reward paid?",
+      "a": "Referral rewards are processed only after the referred customer's loan is officially sanctioned and disbursed by the partner bank or NBFC, and confirmation is received from the lender."
+    },
+    {
+      "q": "Are there any joining fees or upfront costs to refer?",
+      "a": "Never. Referring leads or partnering as a Sub-DSA with CSR Global Alliance is 100% free. We do not collect any registration or processing fee from referrers or borrowers."
+    },
+    {
+      "q": "What makes a lead valid?",
+      "a": "The referred applicant must be a new enquiry not already active in our CRM within the past 60 days, and must consent to being contacted by our advisory team."
+    },
+    {
+      "q": "How are Sub-DSA / Dealer payouts settled?",
+      "a": "Approved payouts are transferred directly via NEFT/IMPS/UPI to the partner's verified bank account subject to applicable TDS norms."
+    }
+  ]
+}

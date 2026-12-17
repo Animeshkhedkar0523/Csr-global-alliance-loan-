@@ -1,0 +1,46 @@
+[
+  {
+    "id": "story-1",
+    "isPlaceholder": true,
+    "customerName": "[Sample Customer Slot — Kolar Contractor]",
+    "town": "Kolar, Karnataka",
+    "machineBought": "Backhoe Loader (JCB 3DX)",
+    "loanType": "Construction Equipment Loan",
+    "rating": 5,
+    "quote": "[Placeholder testimonial — replace with real customer-approved feedback and delivery photo once collected from your Kolar branch clients.]",
+    "image": "/images/equip-backhoe.webp"
+  },
+  {
+    "id": "story-2",
+    "isPlaceholder": true,
+    "customerName": "[Sample Customer Slot — Whitefield Infra Partner]",
+    "town": "Whitefield, Bengaluru",
+    "machineBought": "Hydraulic Excavator (20-Ton)",
+    "loanType": "Construction Equipment Loan",
+    "rating": 5,
+    "quote": "[Placeholder testimonial — replace with verified quote from an East Bengaluru earthmoving contractor after sanction & delivery.]",
+    "image": "/images/hero-excavator.webp"
+  },
+  {
+    "id": "story-3",
+    "isPlaceholder": true,
+    "customerName": "[Sample Customer Slot — Mulbagal Agri Entrepreneur]",
+    "town": "Mulbagal, Kolar District",
+    "machineBought": "4WD Tractor & Loader",
+    "loanType": "Tractor & Farm Loan",
+    "rating": 5,
+    "quote": "[Placeholder testimonial — replace with verified Kannada/English farmer testimonial and real tractor delivery photo.]",
+    "image": "/images/hero-tractor.webp"
+  },
+  {
+    "id": "story-4",
+    "isPlaceholder": true,
+    "customerName": "[Sample Customer Slot — Hoskote Fleet Operator]",
+    "town": "Hoskote Industrial Corridor",
+    "machineBought": "12-Wheel Tipper Truck",
+    "loanType": "Commercial Vehicle Loan",
+    "rating": 5,
+    "quote": "[Placeholder testimonial — replace with real fleet owner testimonial and verified Google Business review reference.]",
+    "image": "/images/loan-commercial-vehicle.webp"
+  }
+]

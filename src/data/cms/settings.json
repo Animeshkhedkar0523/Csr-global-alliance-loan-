@@ -1,0 +1,75 @@
+{
+  "businessName": "CSR Global Alliance",
+  "tagline": "Finance That Builds Futures",
+  "subTagline": "Your Trusted Loan Partner in Kolar & Bengaluru",
+  "phoneDisplay": "+91 70191 69994",
+  "phoneHref": "tel:+917019169994",
+  "whatsappUrl": "https://wa.me/917019169994?text=Hi%20CSR%20Global%20Alliance%2C%20I%20need%20a%20loan",
+  "email": "loans@csrglobalalliance.in",
+  "grievanceEmail": "grievance@csrglobalalliance.in",
+  "grievanceOfficer": "Grievance Officer (To be updated by management)",
+  "workingHours": "Mon–Sat: 9:30 AM – 6:30 PM",
+  "googleReviewsUrl": "https://www.google.com/maps/search/CSR+Global+Alliance+Kolar+Bengaluru",
+  "branches": [
+    {
+      "id": "kolar",
+      "name": "Kolar Head Office",
+      "badge": "Head Office",
+      "address": "MB Road (NH-75), Near Clock Tower Circle, Kolar, Karnataka – 563101 [Update exact door/floor number]",
+      "timings": "Mon–Sat: 9:30 AM – 6:30 PM",
+      "phone": "+91 70191 69994",
+      "mapQuery": "Kolar, Karnataka 563101",
+      "mapUrl": "https://maps.google.com/?q=Kolar,Karnataka+563101",
+      "image": "/images/office-kolar.webp"
+    },
+    {
+      "id": "bengaluru",
+      "name": "Bengaluru Branch Office",
+      "badge": "Branch Office",
+      "address": "Outer Ring Road / KR Puram Corridor, East Bengaluru, Karnataka – 560036 [Update exact suite number]",
+      "timings": "Mon–Sat: 9:30 AM – 6:30 PM",
+      "phone": "+91 70191 69994",
+      "mapQuery": "KR Puram, Bengaluru, Karnataka 560036",
+      "mapUrl": "https://maps.google.com/?q=KR+Puram,Bengaluru,Karnataka+560036",
+      "image": "/images/office-bengaluru.webp"
+    }
+  ],
+  "areasServed": [
+    "Kolar",
+    "KGF (Kolar Gold Fields)",
+    "Mulbagal",
+    "Malur",
+    "Bangarpet",
+    "Srinivaspur",
+    "Hoskote",
+    "Whitefield",
+    "KR Puram",
+    "Electronic City",
+    "Yelahanka",
+    "Peenya Industrial Area",
+    "Devanahalli",
+    "Chikkaballapur",
+    "Bengaluru Rural & Urban"
+  ],
+  "stats": [
+    { "label": "Customers Helped*", "value": 1000, "suffix": "+", "note": "Indicative placeholder — update with verified figure" },
+    { "label": "Loans Facilitated*", "value": 50, "prefix": "₹", "suffix": " Cr+", "note": "Indicative placeholder — update with verified figure" },
+    { "label": "Partner Banks & NBFCs*", "value": 15, "suffix": "+", "note": "Subject to active DSA empanelments" },
+    { "label": "Approval Support*", "value": 48, "suffix": "-Hr", "note": "Subject to complete documents & lender policy" }
+  ],
+  "partnerCategories": [
+    { "name": "Leading Public Sector Banks", "tag": "Empaneled Banking Channel*" },
+    { "name": "Top Private Sector Banks", "tag": "Equipment & Business Desk*" },
+    { "name": "Infrastructure Equipment NBFCs", "tag": "Heavy Machinery Specialist*" },
+    { "name": "Commercial Vehicle Financiers", "tag": "Fleet & Tipper Finance*" },
+    { "name": "MSME & Working Capital NBFCs", "tag": "Unsecured & LAP Solutions*" },
+    { "name": "Agri & Tractor Finance Partners", "tag": "Karnataka Rural Network*" }
+  ],
+  "registrations": [
+    { "title": "GST Registration", "value": "[Insert Verified GSTIN]", "status": "Placeholder" },
+    { "title": "Udyam / MSME Registration", "value": "[Insert Udyam Number]", "status": "Placeholder" },
+    { "title": "DSA Empanelment Letters", "value": "Authorized Facilitation Channel (On File)", "status": "Verified at Branch" }
+  ],
+  "disclaimer": "CSR Global Alliance is a loan facilitation and advisory agency. Loans are sanctioned and disbursed solely by our partner banks/NBFCs at their discretion, subject to their credit policies. We do not charge any upfront fee for loan approval. Interest rates and terms are set by the lender.",
+  "fraudWarning": "We never ask for money before loan sanction. Report suspicious calls to +91 70191 69994."
+}

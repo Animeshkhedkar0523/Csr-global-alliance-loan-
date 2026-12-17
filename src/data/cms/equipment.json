@@ -1,0 +1,74 @@
+[
+  {
+    "id": "backhoe-loader",
+    "name": "Backhoe Loader",
+    "desc": "New & used JCB 3DX, Case, CAT & Mahindra EarthMaster financing.",
+    "image": "/images/equip-backhoe.webp"
+  },
+  {
+    "id": "excavator",
+    "name": "Excavator",
+    "desc": "7-ton to 45-ton crawler excavators for highway, quarry & mining work.",
+    "image": "/images/equip-excavator.webp"
+  },
+  {
+    "id": "mini-excavator",
+    "name": "Mini Excavator",
+    "desc": "Compact urban trenching & utility excavators for Bengaluru sites.",
+    "image": "/images/equip-mini-excavator.webp"
+  },
+  {
+    "id": "crane",
+    "name": "Crane",
+    "desc": "Pick-and-carry hydra cranes, mobile & tower cranes for lifting.",
+    "image": "/images/equip-crane.webp"
+  },
+  {
+    "id": "wheel-loader",
+    "name": "Wheel Loader",
+    "desc": "Front-end loaders for crushers, sand yards & RMC plants.",
+    "image": "/images/equip-wheel-loader.webp"
+  },
+  {
+    "id": "motor-grader",
+    "name": "Motor Grader",
+    "desc": "Precision road-grading & earthworks equipment for NH/SH projects.",
+    "image": "/images/equip-motor-grader.webp"
+  },
+  {
+    "id": "paver",
+    "name": "Paver",
+    "desc": "Asphalt & concrete pavers for municipal and highway contractors.",
+    "image": "/images/equip-paver.webp"
+  },
+  {
+    "id": "compactor-roller",
+    "name": "Compactor / Roller",
+    "desc": "Soil compactors and tandem vibratory rollers for roadbed prep.",
+    "image": "/images/equip-roller.webp"
+  },
+  {
+    "id": "concrete-mixer",
+    "name": "Concrete Mixer",
+    "desc": "Self-loading concrete mixers (Ajax/Schwing) for rapid site pours.",
+    "image": "/images/equip-concrete-mixer.webp"
+  },
+  {
+    "id": "transit-mixer",
+    "name": "Transit Mixer",
+    "desc": "RMC transit mixer trucks for commercial concrete supply fleets.",
+    "image": "/images/equip-transit-mixer.webp"
+  },
+  {
+    "id": "forklift",
+    "name": "Forklift",
+    "desc": "Diesel & electric forklifts for Peenya, Hoskote & Malur warehouses.",
+    "image": "/images/equip-forklift.webp"
+  },
+  {
+    "id": "tipper",
+    "name": "Tipper",
+    "desc": "10-wheel & 12-wheel heavy tippers for aggregates, earth & mining.",
+    "image": "/images/equip-tipper.webp"
+  }
+]
