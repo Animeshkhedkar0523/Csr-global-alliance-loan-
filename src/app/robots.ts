@@ -1,6 +1,19 @@
 import type { MetadataRoute } from "next";
+import { getSiteUrl } from "@/lib/siteUrl";
 
 export default function robots(): MetadataRoute.Robots {
+  if (process.env.NEXT_PUBLIC_SITE_MODE === "demo") {
+    return {
+      rules: [
+        {
+          userAgent: "*",
+          disallow: "/",
+        },
+      ],
+    };
+  }
+
+  const baseUrl = getSiteUrl();
   return {
     rules: [
       {
@@ -9,6 +22,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/cms", "/api/"],
       },
     ],
-    sitemap: "https://csrglobalalliance.in/sitemap.xml",
+    sitemap: `${baseUrl}/sitemap.xml`,
   };
 }

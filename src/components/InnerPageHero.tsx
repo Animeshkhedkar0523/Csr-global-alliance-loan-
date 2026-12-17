@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight, Home } from "lucide-react";
+import { getSiteUrl } from "@/lib/siteUrl";
 
 interface BreadcrumbItem {
   label: string;
@@ -25,16 +26,17 @@ export default function InnerPageHero({
   breadcrumbs,
   cta,
 }: InnerPageHeroProps) {
+  const siteUrl = getSiteUrl();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://csrglobalalliance.in/" },
+      { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
       ...breadcrumbs.map((b, i) => ({
         "@type": "ListItem",
         position: i + 2,
         name: b.label,
-        ...(b.href ? { item: `https://csrglobalalliance.in${b.href}` } : {}),
+        ...(b.href ? { item: `${siteUrl}${b.href}` } : {}),
       })),
     ],
   };

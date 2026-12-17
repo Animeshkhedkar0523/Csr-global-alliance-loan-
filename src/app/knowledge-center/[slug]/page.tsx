@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, MessageCircle, PhoneCall, Share2, UserCheck } from "lucide-react";
 import InnerPageHero from "@/components/InnerPageHero";
 import { cmsData } from "@/lib/cms";
+import { getSiteUrl } from "@/lib/siteUrl";
 
 export async function generateStaticParams() {
   return cmsData.blog.map((post) => ({ slug: post.slug }));
@@ -34,7 +35,7 @@ export default async function BlogArticlePage({
   if (!post) notFound();
 
   const related = cmsData.blog.filter((b) => b.slug !== post.slug).slice(0, 3);
-  const shareUrl = encodeURIComponent(`https://csrglobalalliance.in/knowledge-center/${post.slug}`);
+  const shareUrl = encodeURIComponent(`${getSiteUrl()}/knowledge-center/${post.slug}`);
   const shareTitle = encodeURIComponent(post.title);
 
   return (

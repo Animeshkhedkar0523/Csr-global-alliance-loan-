@@ -43,7 +43,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    const leadId = `CSR-${Date.now().toString().slice(-6)}`;
     const payload = {
+      leadId,
       timestamp: new Date().toISOString(),
       source,
       name: String(name).trim(),
@@ -59,7 +61,15 @@ export async function POST(request: NextRequest) {
     };
 
     // Optional Google Sheets / CRM Webhook integration via env var
-    const webhookUrl = process.env.GOOGLE_SHEET_WEBHOOK_URL;
+    const webhookUrl = process.env.GOOGLE_SHEET_WEBHOOK_URL?.trim();
+    const emailWebhookUrl = process.env.EMAIL_NOTIFICATION_WEBHOOK_URL?.trim();
+
+    if (!webhookUrl && !emailWebhookUrl) {
+      console.warn(
+        `[leads] No lead webhook configured — lead not forwarded (leadId=${leadId}, loanType=${payload.loanType}, city=${payload.city})`
+      );
+    }
+
     if (webhookUrl) {
       await fetch(webhookUrl, {
         method: "POST",
@@ -69,7 +79,6 @@ export async function POST(request: NextRequest) {
     }
 
     // Optional Email notification webhook (e.g., Resend / Formspree / SMTP relay)
-    const emailWebhookUrl = process.env.EMAIL_NOTIFICATION_WEBHOOK_URL;
     if (emailWebhookUrl) {
       await fetch(emailWebhookUrl, {
         method: "POST",
@@ -80,7 +89,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       ok: true,
-      leadId: `CSR-${Date.now().toString().slice(-6)}`,
+      leadId,
       message: "Enquiry received successfully.",
     });
   } catch {

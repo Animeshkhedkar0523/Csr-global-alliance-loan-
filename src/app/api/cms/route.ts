@@ -4,6 +4,22 @@ import path from "node:path";
 
 const ALLOWED_FILES = new Set(["blog", "testimonials", "team", "loans", "settings", "faqs", "referrals"]);
 
+const LIVE_DEMO_READONLY_MSG = "CMS editing is disabled on the live demo. Edit locally and redeploy.";
+
+function isVercelReadOnly(): boolean {
+  return process.env.VERCEL === "1";
+}
+
+function readOnlyErrorResponse() {
+  return NextResponse.json(
+    {
+      ok: false,
+      error: LIVE_DEMO_READONLY_MSG,
+    },
+    { status: 403 }
+  );
+}
+
 export async function GET(req: NextRequest) {
   const collection = req.nextUrl.searchParams.get("collection") || "blog";
   if (!ALLOWED_FILES.has(collection)) {
@@ -11,17 +27,23 @@ export async function GET(req: NextRequest) {
   }
   const filePath = path.resolve("src/data/cms", `${collection}.json`);
   const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
-  return NextResponse.json({ ok: true, collection, data });
+  return NextResponse.json({
+    ok: true,
+    collection,
+    readOnly: isVercelReadOnly(),
+    data,
+  });
 }
 
 export async function POST(req: NextRequest) {
-  // File-system writes are permitted only in local development mode for safety
+  if (isVercelReadOnly()) {
+    return readOnlyErrorResponse();
+  }
   if (process.env.NODE_ENV !== "development") {
     return NextResponse.json(
       {
         ok: false,
-        error:
-          "Live file writes are disabled in production builds. Export JSON from CMS Studio and commit to src/data/cms/.",
+        error: LIVE_DEMO_READONLY_MSG,
       },
       { status: 403 }
     );
@@ -40,4 +62,16 @@ export async function POST(req: NextRequest) {
       { status: 400 }
     );
   }
+}
+
+export async function PUT() {
+  return readOnlyErrorResponse();
+}
+
+export async function PATCH() {
+  return readOnlyErrorResponse();
+}
+
+export async function DELETE() {
+  return readOnlyErrorResponse();
 }

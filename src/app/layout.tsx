@@ -16,9 +16,14 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingActions from "@/components/FloatingActions";
 import GlobalOverlays from "@/components/GlobalOverlays";
+import { getSiteUrl } from "@/lib/siteUrl";
+
+const siteUrl = getSiteUrl();
+const isDemoMode = process.env.NEXT_PUBLIC_SITE_MODE === "demo";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://csrglobalalliance.in"),
+  metadataBase: new URL(siteUrl),
+  ...(isDemoMode ? { robots: { index: false, follow: false } } : {}),
   title: {
     default: "Construction Equipment Loan in Kolar & Bengaluru | CSR Global Alliance",
     template: "%s | CSR Global Alliance",
@@ -56,7 +61,7 @@ const LOCAL_BUSINESS_SCHEMA = {
     "Loan facilitation and DSA advisory agency in Kolar and Bengaluru for construction equipment, commercial vehicles, tractors, MSME business loans, and property loans.",
   telephone: "+91-70191-69994",
   email: "loans@csrglobalalliance.in",
-  url: "https://csrglobalalliance.in",
+  url: siteUrl,
   areaServed: ["Kolar", "Bengaluru", "Karnataka"],
   openingHours: "Mo-Sa 09:30-18:30",
   location: [

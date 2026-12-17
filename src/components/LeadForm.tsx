@@ -73,6 +73,7 @@ export default function LeadForm({
   const isHero = variant === "hero-glass";
   const isDetailed = variant === "detailed";
   const isReferral = variant === "referral";
+  const showOtp = enableOtp && process.env.NEXT_PUBLIC_SITE_MODE !== "demo";
 
   const handleRequestOtp = () => {
     setError("");
@@ -116,7 +117,7 @@ export default function LeadForm({
         return;
       }
     }
-    if (enableOtp && otpRequested && !otpVerified) {
+    if (showOtp && otpRequested && !otpVerified) {
       setError("Please verify your OTP code or continue after verifying.");
       return;
     }
@@ -299,7 +300,7 @@ export default function LeadForm({
                 className="w-full rounded-xl border border-[#E5E7EB] bg-white py-2.5 pl-11 pr-3.5 text-sm text-[#1A1A2E] outline-none transition focus:border-[#1E5AA8] focus:ring-2 focus:ring-[#1E5AA8]/15"
               />
             </div>
-            {enableOtp && !otpVerified && (
+            {showOtp && !otpVerified && (
               <button
                 type="button"
                 onClick={handleRequestOtp}
@@ -309,7 +310,7 @@ export default function LeadForm({
               </button>
             )}
           </div>
-          {enableOtp && otpRequested && !otpVerified && (
+          {showOtp && otpRequested && !otpVerified && (
             <div className="mt-2 rounded-xl bg-[#F7F9FC] p-3 border border-[#E5E7EB]">
               <p className="text-[11px] text-[#4B5563] mb-1.5">
                 Verification Code (Demo OTP: <strong className="text-[#0B2545]">{generatedOtp}</strong>)

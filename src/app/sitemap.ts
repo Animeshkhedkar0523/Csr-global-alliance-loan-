@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { cmsData } from "@/lib/cms";
+import { getSiteUrl } from "@/lib/siteUrl";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://csrglobalalliance.in";
+  const baseUrl = getSiteUrl();
   const staticRoutes = [
     "",
     "/about",
