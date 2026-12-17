@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --color-navy: #0B2545;
+  --color-navy-dark: #071931;
+  --color-amber: #F4A300;
+  --color-amber-hover: #DC9100;
+  --color-blue: #1E5AA8;
+  --color-green: #16A34A;
+  --color-bg: #FFFFFF;
+  --color-surface: #F7F9FC;
+  --color-heading: #1A1A2E;
+  --color-body: #4B5563;
+  --color-border: #E5E7EB;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: var(--color-body);
+  background-color: var(--color-bg);
+}
+
+html[data-lang="kn"] body {
+  font-family: "Noto Sans Kannada", "Inter", system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Layered corporate shadow */
+.card-shadow {
+  box-shadow: 0 10px 30px rgba(11, 37, 69, 0.08);
+}
+
+.card-hover {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(11, 37, 69, 0.13);
+}
+
+/* Thin amber underline accent under section titles */
+.amber-accent {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.amber-accent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #F4A300;
+}
+
+.amber-accent-center::after {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Subtle glassmorphism strictly for hero form card */
+.hero-glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 24px 60px rgba(7, 25, 49, 0.32);
+}
+
+/* Ken Burns zoom animation for hero slides */
+@keyframes kenBurnsZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsZoom 6s ease-out forwards;
+}
+
+/* WhatsApp pulse */
+@keyframes whatsappPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(22, 163, 74, 0);
+  }
+}
+
+.whatsapp-pulse {
+  animation: whatsappPulse 2.2s infinite;
+}
+
+/* Hide scrollbar for clean horizontal scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Consistent warm clarity photo grade */
+.photo-grade {
+  filter: saturate(1.05) contrast(1.02);
+}
